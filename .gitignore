@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Models and Data (Optional: keeping small ones, but usually ignored)
+# lstm_model (1).h5
+# tokenizer.pkl
+# max_len.pkl
+
+# OS
+.DS_Store
+Thumbs.db
